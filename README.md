@@ -5,7 +5,7 @@ AshChecker guides an ASHA worker through a structured home visit, extracts field
 
 **Live App:** https://asha-checker.vercel.app/
 
-![AshChecker Preview](docs/preview.png)
+
 
 ---
 
